@@ -2,6 +2,8 @@
 
 [中文](#中文说明) · [English](#english)
 
+**直接下载 / Download:** [v1.0.0 Release](https://github.com/TuraCyn-zHan/KP-LiquidGlass-Apple-Preset/releases/tag/v1.0.0) · [`Apple macOS 26.ffx`](https://github.com/TuraCyn-zHan/KP-LiquidGlass-Apple-Preset/releases/download/v1.0.0/Apple.macOS.26.ffx)
+
 > **本仓库只包含 After Effects 效果预设（`.ffx`）、说明和对比截图。**
 > **不包含 KP_LiquidGlass 的插件源码或二进制，也不包含任何修改、重命名或中文化的插件版本。**
 
@@ -99,7 +101,7 @@
 
 - 已验证环境：macOS 26.7.3 (Apple Silicon) + Adobe After Effects 2025 (25.6) + 原版 `KP_LiquidGlass` 1.0 (build 12)。
 - 预设的 `Effects Match Name` 是 `KP KP_LiquidGlass`。
-- 如果你在本地使用其他名称/匹配名的修改版插件（例如 `Ae_LiquidGlass_Pro` / `KP Ae_LiquidGlass`），本预设不能直接应用；这也符合本仓库不发布修改版插件的原则。
+- 如果你使用其他名称/匹配名的修改版插件，本预设不能直接应用；这也符合本仓库不发布插件本体或修改版插件的原则。
 - 其他 After Effects / 插件版本是否兼容请自行测试。
 
 ### 许可
@@ -119,6 +121,8 @@
 ## English
 
 **Apple macOS 26 Liquid Glass preset for the open-source After Effects plugin KP_LiquidGlass.**
+
+[Download v1.0.0](https://github.com/TuraCyn-zHan/KP-LiquidGlass-Apple-Preset/releases/tag/v1.0.0)
 
 This repository contains **only** an After Effects `.ffx` effect preset, documentation, and comparison images. It does **not** contain the plugin source, plugin binaries, or any modified/renamed build.
 
